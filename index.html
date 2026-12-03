@@ -1647,6 +1647,13 @@ if(location.search.indexOf("careers=1")!==-1 || location.hash==="#hiring"){
   document.body.classList.add("show-hiring");
 }
 
+// always open at the top of the page (no restored scroll position or hash jump)
+if("scrollRestoration" in history) history.scrollRestoration="manual";
+function toTop(){ var h=document.documentElement, b=h.style.scrollBehavior; h.style.scrollBehavior="auto"; window.scrollTo(0,0); h.style.scrollBehavior=b; }
+toTop();
+window.addEventListener("load", toTop);
+window.addEventListener("pageshow", function(e){ if(e.persisted) toTop(); });
+
 
 // security package pre-select
 document.querySelectorAll("[data-adt]").forEach(function(a){
