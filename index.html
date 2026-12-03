@@ -566,6 +566,14 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 .offer li:before{content:"✓";position:absolute;left:0;top:7px;color:var(--gold-br);font-weight:800;font-size:13px}
 .offer .ofine{font-size:12px;color:var(--faint);line-height:1.6;margin-top:14px}
 .offer .btn{margin-top:18px;align-self:flex-start}
+.offer details.terms{border:none;background:none;margin:12px 0 0;border-radius:0;overflow:visible}
+.offer details.terms summary{padding:6px 0;font-size:12.5px;font-weight:700;color:var(--muted);justify-content:flex-start;gap:8px}
+.offer details.terms summary .pm{font-size:16px}
+.offer details.terms .ofine{margin-top:4px}
+details.fold{background:transparent;border:1px solid var(--line2);border-radius:14px;margin:22px 0 0;overflow:visible}
+details.fold > summary{font-size:15px;color:var(--ink)}
+details.fold > .fold-body{padding:6px 22px 24px}
+@media(max-width:600px){details.fold > .fold-body{padding:4px 14px 18px}}
 .plan.el-plan{border-color:rgba(21,181,163,.28)}
 .plan.el-plan .p-tier{color:var(--earth-br)}
 .noc{background:rgba(255,255,255,.03);border:1px solid var(--line2);border-radius:12px;padding:14px 16px;margin:0 0 18px;font-size:12.5px;color:var(--muted);line-height:1.6}
@@ -847,7 +855,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
     <div class="promo-grid">
       <div class="promo" data-expires="2027-01-06"><span class="tag">Now through Jan 6</span><br><b>Holiday gift</b> with qualifying new 1&nbsp;Gig+ fiber &mdash; a Samsung 43&Prime; TV with soundbar or a Visa Reward Card valued $200&ndash;$300.</div>
       <div class="promo"><span class="tag">Now at all fiber addresses</span><br><b>First 2 months on us</b> on new fiber service, 200&nbsp;Mbps through 7&nbsp;Gig.</div>
-      <div class="promo"><span class="tag">Price Lock &amp; Save</span><br><b>4&ndash;5 year price lock</b> with no annual contract &mdash; plus a $15/mo Mobile + Home discount with qualifying Verizon postpaid mobile.</div>
+      <div class="promo"><span class="tag">Price Lock &amp; Save</span><br><b>4&ndash;5 year price lock</b> with no annual contract &mdash; plus a $15/mo Mobile + Home discount with qualifying postpaid mobile.</div>
     </div>
     <p class="fee-note" style="margin-top:12px">Offers are limited-time, subject to eligibility and availability at your address, and confirmed at the point of sale. Ask your agent for current terms.</p>
   </div>
@@ -931,7 +939,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
           <li>Reward selection email arrives about 14 days after installation</li>
           <li>60 days to choose your gift; gift cards are delivered digitally</li>
         </ul>
-        <p class="ofine">New residential fiber customers only. A valid email address is required at installation. Service must stay active and the first bill must be paid in full to qualify. The full value of the selected gift is charged back by the provider if service is disconnected within the first year. Promotion runs in phases and details may change by phase. Full terms are included in the provider&rsquo;s gift claim email.</p>
+        <details class="terms"><summary><span class="pm">+</span>Offer terms</summary><p class="ofine">New residential fiber customers only. A valid email address is required at installation. Service must stay active and the first bill must be paid in full to qualify. The full value of the selected gift is charged back by the provider if service is disconnected within the first year. Promotion runs in phases and details may change by phase. Full terms are included in the provider&rsquo;s gift claim email.</p></details>
         <a href="#quote" class="btn btn-gold" data-offer="Holiday gift (TV or Visa Reward Card)" data-plan="Fiber 1 Gig">See If My Address Qualifies</a>
       </div>
 
@@ -945,7 +953,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
           <li>4- or 5-year price lock, no annual contract, unlimited data</li>
           <li>Can be combined with the Mobile + Home discount after the free period</li>
         </ul>
-        <p class="ofine">Customers must be new to the provider&rsquo;s fiber internet, and the address must be fiber-capable and eligible for the promotion. Your agent verifies eligibility at your address before you sign.</p>
+        <details class="terms"><summary><span class="pm">+</span>Offer terms</summary><p class="ofine">Customers must be new to the provider&rsquo;s fiber internet, and the address must be fiber-capable and eligible for the promotion. Your agent verifies eligibility at your address before you sign.</p></details>
         <a href="#quote" class="btn btn-ghost" data-offer="2 months on us">Check My Address</a>
       </div>
 
@@ -958,7 +966,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
           <li>2 Gig: $150 Visa Reward Card</li>
           <li>5 Gig &amp; 7 Gig: $200 Visa Reward Card</li>
         </ul>
-        <p class="ofine">New residential fiber customers only. Limited to addresses that already have fiber equipment (ONT) installed and appear on the provider&rsquo;s qualified address list &mdash; not every serviceable home qualifies. A 1-year service agreement is required, and the prorated early termination fee matches the value of the reward card issued.</p>
+        <details class="terms"><summary><span class="pm">+</span>Offer terms</summary><p class="ofine">New residential fiber customers only. Limited to addresses that already have fiber equipment (ONT) installed and appear on the provider&rsquo;s qualified address list &mdash; not every serviceable home qualifies. A 1-year service agreement is required, and the prorated early termination fee matches the value of the reward card issued.</p></details>
         <a href="#quote" class="btn btn-ghost" data-offer="Visa Reward Card (existing ONT)">See If My Address Qualifies</a>
       </div>
 
@@ -973,23 +981,30 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
           <li>Free professional installation on 1 Gig and above</li>
           <li>Unlimited data on every fiber plan</li>
         </ul>
-        <p class="ofine">Price lock length, included equipment, and installation terms vary by speed tier and address, and are confirmed at the point of sale.</p>
+        <details class="terms"><summary><span class="pm">+</span>Offer terms</summary><p class="ofine">Price lock length, included equipment, and installation terms vary by speed tier and address, and are confirmed at the point of sale.</p></details>
         <a href="#quote" class="btn btn-ghost" data-offer="Price lock / no fees">Check My Address</a>
       </div>
 
       <div class="offer reveal">
         <span class="otag">Ongoing</span>
-        <h3>Mobile + Home with Verizon</h3>
-        <p class="osub">Frontier is now a Verizon company. Pair your fiber with a qualifying Verizon postpaid mobile line and save every month &mdash; with Verizon Perks on top.</p>
+        <h3>Mobile + Home discount</h3>
+        <p class="osub">Pair your fiber with a qualifying postpaid mobile line and save every month &mdash; with exclusive perks on top.</p>
         <ul>
-          <li>$15/mo Mobile + Home discount on qualifying fiber and Verizon postpaid mobile accounts</li>
+          <li>$15/mo Mobile + Home discount on qualifying fiber and postpaid mobile accounts</li>
           <li>A $10/mo perk credit on 1 Gig and above</li>
-          <li>Access to exclusive Verizon Perks</li>
+          <li>Access to exclusive mobile perks</li>
           <li>Unbreakable Wi-Fi backup with the first month free</li>
         </ul>
-        <p class="ofine">Mobile + Home requires an active, qualifying Verizon postpaid smartphone or basic phone plan and a fiber plan, both in good standing; business, prepaid, and employee accounts don't qualify, and the discount is limited to one per customer. Enrollment is completed by the customer through the link the providers send by email or text, and the discount can take up to 60 days to appear on the bill.</p>
+        <details class="terms"><summary><span class="pm">+</span>Offer terms</summary><p class="ofine">Mobile + Home requires an active, qualifying postpaid smartphone or basic phone plan and a fiber plan, both in good standing; business, prepaid, and employee accounts don't qualify, and the discount is limited to one per customer. Enrollment is completed by the customer through the link the providers send by email or text, and the discount can take up to 60 days to appear on the bill.</p></details>
         <a href="#quote" class="btn btn-ghost" data-offer="Mobile + Home bundle savings">Ask About Bundling</a>
       </div>
+
+    </div>
+
+    <details class="fold">
+      <summary>EarthLink fiber &amp; 5G offers <span class="pm">+</span></summary>
+      <div class="fold-body">
+    <div class="offer-grid">
 
       <div class="offer reveal">
         <span class="otag">EarthLink · Updated</span>
@@ -1002,7 +1017,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
           <li>Symmetrical upload and download speeds</li>
           <li>Unlimited data</li>
         </ul>
-        <p class="ofine">A monthly router fee and a one-time installation fee apply, and a processing and handling fee is due at the point of sale. Fiber speed availability depends on your region. Your agent reviews every rate and fee with you before anything is signed. Complete Home Today LLC is an authorized EarthLink reseller and is not EarthLink; EarthLink sets these terms and provides and bills the service.</p>
+        <details class="terms"><summary><span class="pm">+</span>Offer terms</summary><p class="ofine">A monthly router fee and a one-time installation fee apply, and a processing and handling fee is due at the point of sale. Fiber speed availability depends on your region. Your agent reviews every rate and fee with you before anything is signed. Complete Home Today LLC is an authorized EarthLink reseller and is not EarthLink; EarthLink sets these terms and provides and bills the service.</p></details>
         <a href="#quote" class="btn btn-ghost" data-offer="EarthLink fiber intro promo (500M / 1 Gig)">Ask About EarthLink Fiber</a>
       </div>
 
@@ -1017,7 +1032,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
           <li>Easy self-installation &mdash; no technician appointment to wait on</li>
           <li>We check fiber and 5G against your address in one pass</li>
         </ul>
-        <p class="ofine">A monthly modem rental applies, and a processing and handling fee is due at the point of sale. Wireless speeds depend on network conditions, equipment, and location, and are not guaranteed or symmetrical. Complete Home Today LLC is an authorized EarthLink reseller and is not EarthLink; EarthLink provides and bills this service.</p>
+        <details class="terms"><summary><span class="pm">+</span>Offer terms</summary><p class="ofine">A monthly modem rental applies, and a processing and handling fee is due at the point of sale. Wireless speeds depend on network conditions, equipment, and location, and are not guaranteed or symmetrical. Complete Home Today LLC is an authorized EarthLink reseller and is not EarthLink; EarthLink provides and bills this service.</p></details>
         <a href="#quote" class="btn btn-ghost" data-offer="EarthLink 5G Home Internet Unlimited" data-plan="Wireless 5G Home Internet">Check Both Networks</a>
       </div>
 
@@ -1031,14 +1046,16 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
           <li>No contract required</li>
           <li>Easy self-installation</li>
         </ul>
-        <p class="ofine">New EarthLink 5G Home Internet Unlimited customers only. Eligibility is determined by EarthLink at the time of order, and not every order qualifies. A processing and handling fee is due at the point of sale. Complete Home Today LLC is an authorized EarthLink reseller and is not EarthLink; EarthLink sets these terms and provides and bills the service.</p>
+        <details class="terms"><summary><span class="pm">+</span>Offer terms</summary><p class="ofine">New EarthLink 5G Home Internet Unlimited customers only. Eligibility is determined by EarthLink at the time of order, and not every order qualifies. A processing and handling fee is due at the point of sale. Complete Home Today LLC is an authorized EarthLink reseller and is not EarthLink; EarthLink sets these terms and provides and bills the service.</p></details>
         <a href="#quote" class="btn btn-ghost" data-offer="EarthLink 5G Savings Promotion (modem fee waiver)" data-plan="Wireless 5G Home Internet">See If I Qualify</a>
       </div>
 
     </div>
+      </div>
+    </details>
 
     <div class="mobile-offers reveal" style="margin-top:34px">
-      <h3 style="font-family:'Archivo',sans-serif;font-weight:800;font-size:22px;margin-bottom:6px">Verizon mobile offers available</h3>
+      <h3 style="font-family:'Archivo',sans-serif;font-weight:800;font-size:22px;margin-bottom:6px">Mobile offers available</h3>
       <p style="color:var(--muted);font-size:14.5px;margin-bottom:14px">Ask your agent which mobile offers apply to you.</p>
       <details>
         <summary>See the products and plans with current discounts or promotions <span class="pm">+</span></summary>
@@ -1053,12 +1070,12 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
             <li><b>Pay off your phone</b> &mdash; a Mastercard reward card when you switch your number and buy a new phone, no trade-in required</li>
             <li><b>Bring a number</b> &mdash; a discount on each line you port in</li>
             <li><b>Switch &amp; save and Better Deal discounts</b> &mdash; savings when you bring a bill from select competitors</li>
-            <li><b>Mobile + Home</b> &mdash; a monthly discount when you pair Verizon postpaid mobile with qualifying Frontier fiber</li>
-            <li><b>Verizon Perks</b> &mdash; exclusive add-on perks for mobile customers</li>
-            <li><b>Identity Secure and Verizon Family Plus</b> &mdash; included with Unlimited Ultimate (customer activation required)</li>
+            <li><b>Mobile + Home</b> &mdash; a monthly discount when you pair postpaid mobile with qualifying Frontier fiber</li>
+            <li><b>Mobile perks</b> &mdash; exclusive add-on perks for mobile customers</li>
+            <li><b>Identity Secure and Family Plus</b> &mdash; included with Unlimited Ultimate (customer activation required)</li>
           </ul>
-          <p class="ofine" style="margin-top:14px">Mobile offers are created, provided, and billed by Verizon, not by Complete Home Today. Eligibility requirements apply, including new lines, port-ins, device purchases, or qualifying plans depending on the offer. Offers are limited-time and subject to change; your agent confirms current terms before anything is signed.</p>
-          <a href="#quote" class="btn btn-ghost" data-offer="Verizon mobile offers" style="margin-top:14px">Ask About Mobile Offers</a>
+          <p class="ofine" style="margin-top:14px">Mobile offers are created, provided, and billed by the mobile carrier, not by Complete Home Today. Eligibility requirements apply, including new lines, port-ins, device purchases, or qualifying plans depending on the offer. Offers are limited-time and subject to change; your agent confirms current terms before anything is signed.</p>
+          <a href="#quote" class="btn btn-ghost" data-offer="Mobile offers" style="margin-top:14px">Ask About Mobile Offers</a>
         </div>
       </details>
     </div>
@@ -1071,6 +1088,9 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 <section id="addons">
   <div class="wrap">
     <div class="sec-head reveal"><div class="eyebrow">Value-Added Services</div><h2>Make your connection do more</h2><p>Optional add-ons that strengthen coverage, security, and support — mix and match with any plan.</p></div>
+    <details class="fold">
+      <summary>See all add-ons <span class="pm">+</span></summary>
+      <div class="fold-body">
     <div class="prov-block reveal">
       <div class="prov-label"><span class="pl-name">Wi-Fi &amp; Coverage</span><span class="pl-line"></span></div>
       <div class="cards">
@@ -1089,6 +1109,8 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
       </div>
     </div>
     <p class="fee-note">Add-on availability and pricing are confirmed at the point of sale and may be subject to tax. Some services require provider-supplied equipment.</p>
+      </div>
+    </details>
   </div>
 </section>
 
@@ -1096,11 +1118,16 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 <section id="tv" style="background:#060608;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
   <div class="wrap">
     <div class="sec-head reveal"><div class="eyebrow">TV &amp; Streaming</div><h2>Add entertainment to your fiber</h2><p>Bundle streaming with your fiber service — one bill, one powerful experience.</p></div>
+    <details class="fold">
+      <summary>See TV &amp; streaming options <span class="pm">+</span></summary>
+      <div class="fold-body">
     <div class="tv-grid">
       <div class="tv reveal"><h3>Netflix &amp; Pro Wi-Fi Bundle</h3><p style="color:var(--muted);font-size:14px">Entertainment and coverage in one simple package.</p><div class="tv-quote">Custom quote at availability check</div><ul><li>Netflix Premium — ad-free movies &amp; shows</li><li>Whole-Home Wi-Fi mesh coverage</li><li>Wi-Fi Security included</li><li>Billed alongside your internet service</li></ul><a href="#quote" class="btn btn-ghost" style="margin-top:auto;justify-content:center" data-offer="Netflix &amp; Pro Wi-Fi bundle">Ask About This Bundle</a></div>
       <div class="tv reveal"><h3>YouTube TV</h3><p style="color:var(--muted);font-size:14px">Cable-free live TV that pairs perfectly with fiber.</p><div class="tv-quote">Custom quote at availability check</div><ul><li>100+ channels of live sports, news &amp; shows</li><li>Unlimited DVR storage</li><li>Up to six accounts per household</li><li>No contracts — billed alongside your internet</li><li><b>Customer activation required</b> — you finish setup with a Google account using the link the provider sends by email or text</li></ul><a href="#quote" class="btn btn-ghost" style="margin-top:auto;justify-content:center" data-offer="YouTube TV ($10/mo off for 12 months)">Ask About YouTube TV</a></div>
     </div>
     <p class="fee-note">Video and streaming products are provided and billed by the applicable service provider and its streaming partners, not by Complete Home Today. Availability, channel lineups, promotional discounts, and pricing are set by the provider, vary by address, and are subject to change without notice. Promotional discounts may run for a limited number of billing cycles before the standard rate applies. YouTube TV requires customer activation with a Google account using the link the provider sends; the activation link expires if it is not used. Final pricing and terms are confirmed at the point of sale.</p>
+      </div>
+    </details>
   </div>
 </section>
 
@@ -1159,7 +1186,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
         <div class="noc"><b>Notice at Collection</b>We collect the identifiers and service details you enter here &mdash; your name, address, phone, email, and information about your current and desired services &mdash; to check availability at your address, prepare a quote, and contact you about internet and home alarm services. We share them with the providers needed to fulfill your request. We do not sell your personal information. We keep inquiry and consent records for up to five years. Full details, and how to exercise your rights, are in our <a href="privacy-policy.html">Privacy Policy</a>. Questions or requests: <a href="tel:+14089094484">(408) 909-4484</a>.</div>
         <div class="fsec">Your current services</div>
         <div class="form-grid">
-          <div class="field full"><label for="q-isp">Current internet provider</label><select id="q-isp" name="current_internet_provider"><option value="">Select provider</option><option>AT&amp;T</option><option>Spectrum</option><option>Frontier</option><option>Xfinity / Comcast</option><option>Cox</option><option>T-Mobile</option><option>Verizon</option><option>Optimum</option><option>CenturyLink</option><option>Starlink</option><option>Other</option><option>New home / no current service</option><option>None / no internet</option></select></div>
+          <div class="field full"><label for="q-isp">Current internet provider</label><select id="q-isp" name="current_internet_provider"><option value="">Select provider</option><option>AT&amp;T</option><option>Spectrum</option><option>Frontier</option><option>Xfinity / Comcast</option><option>Cox</option><option>T-Mobile</option><option>Optimum</option><option>CenturyLink</option><option>Starlink</option><option>Other</option><option>New home / no current service</option><option>None / no internet</option></select></div>
           <div class="field"><label for="q-speed">Current speed</label><select id="q-speed" name="current_speed"><option value="">Not sure</option><option>Under 100 Mbps</option><option>100-300 Mbps</option><option>300-500 Mbps</option><option>500 Mbps - 1 Gig</option><option>1 Gig or higher</option></select></div>
           <div class="field"><label for="q-tv">Is there a TV service?</label><select id="q-tv" name="has_tv_service"><option value="">Select</option><option>No</option><option>Yes</option></select></div>
           <div class="field full cond" id="cond-tvprov" hidden><label for="q-tvprov">TV service provider</label><select id="q-tvprov" name="tv_provider"><option value="">Select provider</option><option>DirecTV</option><option>Dish</option><option>Spectrum TV</option><option>Xfinity TV</option><option>AT&amp;T / U-verse</option><option>YouTube TV</option><option>Hulu Live</option><option>Other streaming</option><option>Other</option></select></div>
@@ -1280,6 +1307,9 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
     </div>
 
     <div class="form-card reveal">
+      <details class="fold" style="margin:0;border:none">
+      <summary>Write a review <span class="pm">+</span></summary>
+      <div class="fold-body" style="padding:6px 0 0">
       <form id="reviewForm" novalidate>
         <input type="hidden" name="xxTrustedFormCertUrl"><input type="hidden" name="xxTrustedFormPingUrl">
         <input type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
@@ -1311,6 +1341,8 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
         <h3>Thank you for the review</h3>
         <p>A person reads every submission before it goes up. If we publish yours, it will appear on this page as written.</p>
       </div>
+      </div>
+      </details>
     </div>
 
   </div>
@@ -1402,6 +1434,9 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 <section style="background:var(--navy);padding:84px 0">
   <div class="wrap">
     <div class="sec-head reveal stat-intro"><div class="eyebrow gold">What the research says</div><h2>Why people are walking away from the W-2 job</h2><p>Not our opinion — findings from the most-cited workplace studies of the past few years: Pew Research Center, Gallup, and MIT Sloan Management Review.</p></div>
+    <details class="fold">
+      <summary>See the research <span class="pm">+</span></summary>
+      <div class="fold-body">
     <div class="stat-grid">
       <div class="stat-card reveal"><div class="stat-fig">Only 31% Engaged</div><div class="stat-claim">U.S. worker engagement just hit a 10-year low. The rest are coasting or checked out.</div><a class="stat-src" href="https://www.gallup.com/workplace/654911/employee-engagement-sinks-year-low.aspx" target="_blank" rel="noopener noreferrer">Gallup · 2024 ↗</a></div>
       <div class="stat-card reveal"><div class="stat-fig">A Toxic Workplace</div><div class="stat-claim">Predicts who quits 10.4&times; more powerfully than pay does — the single biggest driver of turnover.</div><a class="stat-src" href="https://sloanreview.mit.edu/article/toxic-culture-is-driving-the-great-resignation/" target="_blank" rel="noopener noreferrer">MIT Sloan Management Review · 2022 ↗</a></div>
@@ -1411,6 +1446,8 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
       <div class="stat-card reveal"><div class="stat-fig">No Say</div><div class="stat-claim">45% walked away over having no say in when they work — no control of their own hours.</div><a class="stat-src" href="https://www.pewresearch.org/short-reads/2022/03/09/majority-of-workers-who-quit-a-job-in-2021-cite-low-pay-no-opportunities-for-advancement-feeling-disrespected/" target="_blank" rel="noopener noreferrer">Pew Research Center · 2022 ↗</a></div>
     </div>
     <p class="stat-note reveal">The pattern is consistent: <b>capped pay, a boss who decides your future, no flexibility, and feeling like a number.</b> Independent contracting isn't the right move for everyone — it trades guaranteed pay for control over how you work. This page describes that trade, not an income opportunity.</p>
+      </div>
+    </details>
   </div>
 </section>
 
@@ -1422,6 +1459,9 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
       <h2>The 9-to-5 isn't working &mdash; and people are saying so</h2>
       <p>It is not just a feeling. Across the country workers are burned out, checked out, and falling behind &mdash; and here in the Inland Empire the average commute alone runs about 32 minutes each way, among the longest in the nation, before the workday even starts.</p>
     </div>
+    <details class="fold">
+      <summary>Read what workers are saying <span class="pm">+</span></summary>
+      <div class="fold-body">
     <div class="qgrid">
       <div class="qcard reveal">
         <div class="qmark">&ldquo;</div>
@@ -1449,6 +1489,8 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
       </div>
     </div>
     <p class="voices-flip">The pattern is the same everywhere: <b>capped pay, a long commute, a manager who decides your ceiling, and not much left at the end of the month.</b> Contracting independently flips the control side of that &mdash; you set your own schedule, choose your own service areas, and run your own business rather than fitting into someone else’s structure. It carries its own risks: commission-only, no guaranteed work, and no guaranteed income.</p>
+      </div>
+    </details>
     <div class="hiring-hero-cta" style="margin-top:24px">
       <a href="#hireForm" class="btn btn-red">See if contracting fits your business</a>
     </div>
